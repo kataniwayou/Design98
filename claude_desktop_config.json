@@ -1,0 +1,80 @@
+{
+  "mcpServers": {
+    "schema-manager": {
+      "command": "C:\\Users\\Administrator\\source\\repos\\Design96\\MCPs\\MCP.Schema\\bin\\Debug\\net9.0\\MCP.Schema.exe",    
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\Administrator\\source\\repos\\Design96\\MCPs\\MCP.Schema\\bin\\Debug\\net9.0"
+    },
+    "address-manager": {
+      "command": "C:\\Users\\Administrator\\source\\repos\\Design96\\MCPs\\MCP.Address\\bin\\Debug\\net9.0\\MCP.Address.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\Administrator\\source\\repos\\Design96\\MCPs\\MCP.Address\\bin\\Debug\\net9.0"
+    },
+    "delivery-manager": {
+      "command": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Delivery\\bin\\Debug\\net9.0\\MCP.Delivery.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Delivery\\bin\\Debug\\net9.0"
+    },
+    "processor-manager": {
+      "command": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Processor\\bin\\Debug\\net9.0\\MCP.Processor.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Processor\\bin\\Debug\\net9.0"
+    },
+    "step-manager": {
+      "command": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Step\\bin\\Debug\\net9.0\\MCP.Step.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Step\\bin\\Debug\\net9.0"
+    },
+    "assignment-manager": {
+      "command": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Assignment\\bin\\Debug\\net9.0\\MCP.Assignment.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Assignment\\bin\\Debug\\net9.0"
+    },
+    "plugin-manager": {
+      "command": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Plugin\\bin\\Debug\\net9.0\\MCP.Plugin.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Plugin\\bin\\Debug\\net9.0"
+    },
+    "workflow-manager": {
+      "command": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Workflow\\bin\\Debug\\net9.0\\MCP.Workflow.exe",
+      "args": [],
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "cwd": "C:\\Users\\UserL\\source\\repos\\Design97\\MCPs\\MCP.Workflow\\bin\\Debug\\net9.0"
+    },
+    "elasticsearch-mcp-server": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm",
+        "-e", "ES_URL",
+        "docker.elastic.co/mcp/elasticsearch",
+        "stdio"
+      ],
+      "env": {
+        "ES_URL": "http://host.docker.internal:9200"
+      }
+    }
+  }
+}
